@@ -1,0 +1,7 @@
+{
+  "name": "S.I.A.lertas - Sistema Integrado de Alertas",
+  "description": "Critical real-time meteorological monitoring system for Civil Defense, analyzing river levels and urban weather data to detect flooding and landslide risks.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
